@@ -13,7 +13,13 @@ git clone https://github.com/jhCarneiro/Cruzadinha.git
 cd Cruzadinha
 ```
 
-Open [teste.html](teste.html) in your browser. Select a clue, enter an answer and use the validation controls to check it. The game displays local images for correct and incorrect answers.
+Open [teste.html](teste.html) in a browser. No server or package installation is required.
+
+1. Select a **dica** button to reveal a clue in Portuguese.
+2. Enter an answer in the crossword grid and use the validation controls.
+3. Check the visual feedback. The game uses local images for correct and incorrect answers.
+
+If you are reviewing the implementation, compare the clues with the [answer reference](respostas_arq.txt).
 
 ## Architecture
 
